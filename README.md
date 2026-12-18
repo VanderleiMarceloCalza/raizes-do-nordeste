@@ -52,7 +52,7 @@ O sistema foi desenvolvido utilizando Java, Spring Boot, Hibernate, Thymeleaf e 
 
 ## Tecnologias Utilizadas
 
-* Java 21
+* Java 17
 * Spring Boot
 * Spring MVC
 * Spring Data JPA
